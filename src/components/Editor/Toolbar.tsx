@@ -61,35 +61,38 @@ export const Toolbar: React.FC<ToolbarProps> = ({
   });
 
   return (
-    <div className="flex flex-col w-16 bg-[#1a1b1e] border-r border-white/10 py-4 items-center gap-6">
-      <div {...getRootProps()} className="cursor-pointer p-2 hover:bg-white/5 rounded-lg transition-colors group relative">
+    <div className="flex flex-col w-full items-center gap-6">
+      <div {...getRootProps()} className="cursor-pointer p-2 hover:bg-white/5 dark:hover:bg-black/5 rounded-lg transition-colors group relative">
         <input {...getInputProps()} />
         <Plus className="w-6 h-6 text-white/70 group-hover:text-white" />
         <span className="absolute left-full ml-2 px-2 py-1 bg-black text-[10px] text-white rounded opacity-0 group-hover:opacity-100 whitespace-nowrap z-50">Add Media</span>
       </div>
 
-      <button onClick={onAddText} className="p-2 hover:bg-white/5 rounded-lg transition-colors group relative">
-        <TextIcon className="w-6 h-6 text-white/70 group-hover:text-white" />
+      <button 
+        onClick={() => onAddText()}
+        className="p-2 hover:bg-white/5 dark:hover:bg-black/5 rounded-lg transition-colors group relative"
+      >
+        <TextIcon className="w-6 h-6 text-white/70 dark:text-black/70 group-hover:text-white dark:group-hover:text-black" />
         <span className="absolute left-full ml-2 px-2 py-1 bg-black text-[10px] text-white rounded opacity-0 group-hover:opacity-100 whitespace-nowrap z-50">Add Text</span>
       </button>
 
-      <button className="p-2 hover:bg-white/5 rounded-lg transition-colors group relative">
-        <Music className="w-6 h-6 text-white/70 group-hover:text-white" />
+      <button className="p-2 hover:bg-white/5 dark:hover:bg-black/5 rounded-lg transition-colors group relative">
+        <Music className="w-6 h-6 text-white/70 dark:text-black/70 group-hover:text-white dark:group-hover:text-black" />
         <span className="absolute left-full ml-2 px-2 py-1 bg-black text-[10px] text-white rounded opacity-0 group-hover:opacity-100 whitespace-nowrap z-50">Add Music</span>
       </button>
 
       <button 
         onClick={handleRecordClick}
-        className={`p-2 rounded-lg transition-colors group relative ${isRecording ? 'bg-red-500/20 text-red-500' : 'hover:bg-white/5 text-white/70'}`}
+        className={`p-2 rounded-lg transition-colors group relative ${isRecording ? 'bg-red-500/20 text-red-500' : 'hover:bg-white/5 dark:hover:bg-black/5 text-white/70 dark:text-black/70'}`}
       >
-        <Mic className={`w-6 h-6 ${isRecording ? 'animate-pulse' : 'group-hover:text-white'}`} />
+        <Mic className={`w-6 h-6 ${isRecording ? 'animate-pulse' : 'group-hover:text-white dark:group-hover:text-black'}`} />
         <span className="absolute left-full ml-2 px-2 py-1 bg-black text-[10px] text-white rounded opacity-0 group-hover:opacity-100 whitespace-nowrap z-50">
           {isRecording ? 'Stop Recording' : 'Record Voice'}
         </span>
       </button>
 
-      <button className="p-2 hover:bg-white/5 rounded-lg transition-colors group relative">
-        <Zap className="w-6 h-6 text-white/70 group-hover:text-white" />
+      <button className="p-2 hover:bg-white/5 dark:hover:bg-black/5 rounded-lg transition-colors group relative">
+        <Zap className="w-6 h-6 text-white/70 dark:text-black/70 group-hover:text-white dark:group-hover:text-black" />
         <span className="absolute left-full ml-2 px-2 py-1 bg-black text-[10px] text-white rounded opacity-0 group-hover:opacity-100 whitespace-nowrap z-50">Effects</span>
       </button>
 
@@ -103,9 +106,9 @@ export const Toolbar: React.FC<ToolbarProps> = ({
 
         <button 
           onClick={onExport}
-          className="p-2 hover:bg-white/5 rounded-lg transition-colors group relative"
+          className="p-2 hover:bg-white/5 dark:hover:bg-black/5 rounded-lg transition-colors group relative"
         >
-          <Download className="w-6 h-6 text-white/70 group-hover:text-white" />
+          <Download className="w-6 h-6 text-white/70 dark:text-black/70 group-hover:text-white dark:group-hover:text-black" />
           <span className="absolute left-full ml-2 px-2 py-1 bg-black text-[10px] text-white rounded opacity-0 group-hover:opacity-100 whitespace-nowrap z-50">Export</span>
         </button>
       </div>

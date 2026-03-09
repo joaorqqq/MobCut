@@ -47,4 +47,5 @@ export interface ProjectState {
   totalDuration: number;
   isPlaying: boolean;
   showWatermark: boolean;
+  selectedClipId: string | null;
 }

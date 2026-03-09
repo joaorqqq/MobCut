@@ -10,6 +10,7 @@ export function useEditor() {
     totalDuration: 0,
     isPlaying: false,
     showWatermark: true,
+    selectedClipId: null,
   });
 
   const timerRef = useRef<number | null>(null);
