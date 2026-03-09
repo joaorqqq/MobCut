@@ -1,0 +1,7 @@
+{
+  "name": "MobCut",
+  "description": "A powerful web-based video editor with effects, music, text, and voice recording, inspired by YouCut.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
